@@ -1,0 +1,128 @@
+.apiarios-container {
+    max-width: 720px;
+    margin: auto;
+    padding: 25px 18px 40px;
+}
+
+.voltar {
+    display: inline-block;
+    color: #355b40;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.titulo-pagina {
+    margin-bottom: 25px;
+}
+
+.titulo-pagina h1 {
+    font-size: 28px;
+    color: #243d2d;
+    margin: 8px 0;
+}
+
+.titulo-pagina p {
+    color: #788078;
+    font-size: 14px;
+}
+
+.formulario-apiario {
+    background: white;
+    padding: 22px;
+    border-radius: 18px;
+    border: 1px solid #e7e9e2;
+}
+
+.formulario-apiario h2,
+.lista-apiarios h2 {
+    color: #243d2d;
+    font-size: 19px;
+    margin: 0 0 20px;
+}
+
+#formApiario {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+#formApiario label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #354438;
+}
+
+#formApiario input,
+#formApiario textarea {
+    padding: 13px;
+    border: 1px solid #dfe3da;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: inherit;
+    margin-bottom: 8px;
+    width: 100%;
+}
+
+#formApiario textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+#formApiario input:focus,
+#formApiario textarea:focus {
+    outline: 2px solid #a5bda4;
+    border-color: #355b40;
+}
+
+#formApiario button {
+    background: #243d2d;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 11px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.lista-apiarios {
+    margin-top: 30px;
+}
+
+.apiario-card {
+    background: white;
+    padding: 17px;
+    border-radius: 14px;
+    border: 1px solid #e7e9e2;
+    margin-bottom: 12px;
+}
+
+.apiario-card h3 {
+    color: #243d2d;
+    margin: 0 0 10px;
+}
+
+.apiario-card p {
+    color: #788078;
+    font-size: 13px;
+    margin: 6px 0;
+}
+
+.mensagem-vazia {
+    color: #788078;
+    text-align: center;
+    padding: 20px;
+}
+
+.excluir-apiario {
+    background: #f8e9e6;
+    color: #a33c30;
+    border: none;
+    padding: 9px 13px;
+    border-radius: 8px;
+    margin-top: 12px;
+    cursor: pointer;
+}
+

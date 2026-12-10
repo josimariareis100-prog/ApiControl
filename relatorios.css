@@ -1,0 +1,158 @@
+.topo-relatorios {
+  background: #174d35;
+  color: white;
+  padding: 25px 20px;
+  border-radius: 0 0 25px 25px;
+}
+
+.topo-relatorios h1 {
+  margin: 20px 0 5px;
+}
+
+.topo-relatorios p {
+  margin: 0;
+  opacity: 0.85;
+}
+
+.voltar {
+  color: white;
+  text-decoration: none;
+}
+
+.conteudo-relatorios {
+  padding: 20px;
+  max-width: 650px;
+  margin: auto;
+}
+
+.indicadores {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.indicador {
+  background: #f5e7b8;
+  color: #174d35;
+  padding: 18px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.indicador strong {
+  font-size: 23px;
+}
+
+.relatorio-card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 18px;
+  box-shadow: 0 3px 12px #00000010;
+}
+
+.relatorio-card h2 {
+  color: #174d35;
+  margin-top: 0;
+  font-size: 19px;
+}
+
+.linha-relatorio,
+.barra-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e8eee9;
+  color: #536258;
+}
+
+.linha-relatorio strong,
+.barra-info strong {
+  color: #174d35;
+}
+
+.saldo-relatorio {
+  border-bottom: none;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.barra-fundo {
+  height: 12px;
+  background: #e6eee8;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+.barra-producao {
+  height: 100%;
+  width: 0%;
+  background: #dba928;
+  border-radius: 20px;
+  transition: width 0.4s;
+}
+
+#mediaProducao {
+  color: #68756c;
+  font-size: 14px;
+}
+
+.botao-atualizar {
+  width: 100%;
+  background: #dba928;
+  color: #173c2b;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+.botoes-relatorio {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.botoes-relatorio button {
+  flex: 1;
+  background: #174d35;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+@media print {
+  .topo-relatorios .voltar,
+  .botao-atualizar,
+  .botoes-relatorio {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+  }
+
+  .relatorio-card,
+  .indicador {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  .conteudo-relatorios {
+    max-width: 100%;
+  }
+}
+

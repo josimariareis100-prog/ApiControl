@@ -1,0 +1,173 @@
+.colmeias-container {
+    max-width: 720px;
+    margin: auto;
+    padding: 25px 18px 40px;
+}
+
+.resumo-colmeias {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.resumo-colmeias div {
+    background: white;
+    padding: 18px;
+    border-radius: 15px;
+    border: 1px solid #e7e9e2;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.resumo-colmeias span {
+    color: #788078;
+    font-size: 12px;
+}
+
+.resumo-colmeias strong {
+    color: #243d2d;
+    font-size: 26px;
+}
+
+.cadastro-colmeia {
+    background: white;
+    padding: 22px;
+    border-radius: 18px;
+    border: 1px solid #e7e9e2;
+}
+
+.cadastro-colmeia h2,
+.lista-colmeias h2,
+.historico-inspecoes h2 {
+    color: #243d2d;
+    font-size: 19px;
+    margin: 0 0 18px;
+}
+
+#formColmeia {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+#formColmeia label {
+    color: #354438;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+#formColmeia input,
+#formColmeia select,
+#formColmeia textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dfe3da;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: inherit;
+    background: white;
+    margin-bottom: 8px;
+}
+
+#formColmeia textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+#formColmeia button {
+    background: #243d2d;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 11px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.lista-colmeias,
+.historico-inspecoes {
+    margin-top: 30px;
+}
+
+.colmeia-card,
+.inspecao-card {
+    background: white;
+    padding: 17px;
+    border-radius: 15px;
+    border: 1px solid #e7e9e2;
+    margin-bottom: 12px;
+}
+
+.colmeia-card h3,
+.inspecao-card h3 {
+    color: #243d2d;
+    margin: 0 0 10px;
+}
+
+.colmeia-card p,
+.inspecao-card p {
+    color: #788078;
+    font-size: 13px;
+    margin: 7px 0;
+}
+
+.status-colmeia {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    background: #eaf0e8;
+    color: #355b40;
+    margin-bottom: 8px;
+}
+
+.status-colmeia.observacao {
+    background: #fff4d9;
+    color: #85651f;
+}
+
+.status-colmeia.inativa {
+    background: #f8e9e6;
+    color: #a33c30;
+}
+
+.acoes-colmeia {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 13px;
+}
+
+.acoes-colmeia button {
+    padding: 9px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-inspecao {
+    background: #eaf0e8;
+    color: #355b40;
+}
+
+.btn-excluir {
+    background: #f8e9e6;
+    color: #a33c30;
+}
+
+.mensagem-vazia {
+    color: #788078;
+    text-align: center;
+    padding: 20px;
+}
+
+.inspecao-card {
+    border-left: 4px solid #d9ae48;
+}
+

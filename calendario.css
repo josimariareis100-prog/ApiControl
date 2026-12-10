@@ -1,0 +1,149 @@
+.topo-calendario {
+  background: #174d35;
+  color: white;
+  padding: 25px 20px;
+  border-radius: 0 0 25px 25px;
+}
+
+.topo-calendario h1 {
+  margin: 20px 0 5px;
+}
+
+.topo-calendario p {
+  margin: 0;
+  opacity: 0.85;
+}
+
+.voltar {
+  color: white;
+  text-decoration: none;
+}
+
+.conteudo-calendario {
+  padding: 20px;
+  max-width: 650px;
+  margin: auto;
+}
+
+.resumo-calendario {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.resumo-calendario div {
+  background: #f5e7b8;
+  color: #174d35;
+  padding: 18px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.resumo-calendario strong {
+  font-size: 23px;
+}
+
+.formulario-calendario,
+.lista-calendario {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 22px;
+  box-shadow: 0 3px 12px #00000010;
+}
+
+.formulario-calendario h2,
+.lista-calendario h2 {
+  color: #174d35;
+  margin-top: 0;
+}
+
+#formCalendario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#formCalendario label {
+  font-weight: 600;
+  color: #315541;
+}
+
+#formCalendario input,
+#formCalendario select,
+#formCalendario textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d5ded6;
+  border-radius: 9px;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+#formCalendario textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+
+#formCalendario button {
+  background: #dba928;
+  color: #173c2b;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.atividade-card {
+  border: 1px solid #e2e8e2;
+  border-left: 5px solid #dba928;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 12px;
+}
+
+.atividade-card h3 {
+  margin: 0 0 8px;
+  color: #174d35;
+}
+
+.atividade-card p {
+  margin: 5px 0;
+  color: #536258;
+}
+
+.atividade-card button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #f4dddd;
+  color: #8a2929;
+  cursor: pointer;
+}
+
+.sem-atividades {
+  color: #68756c;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.atividade-atrasada {
+  border-left-color: #c04444;
+}
+
+.atividade-concluida {
+  border-left-color: #21834b;
+}
+
+.atividade-card .concluir {
+  background: #e0f1e5;
+  color: #176438;
+  margin-right: 6px;
+}
+
