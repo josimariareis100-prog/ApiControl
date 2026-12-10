@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ApiControl - Calendário</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/calendario.css">
+</head>
+<body>
+
+<header class="topo-calendario">
+  <a href="index.html" class="voltar">← Voltar</a>
+  <h1>Calendário 📅</h1>
+  <p>Organize suas atividades no apiário.</p>
+</header>
+
+<main class="conteudo-calendario">
+
+  <section class="resumo-calendario">
+    <div>
+      <span>Atividades cadastradas</span>
+      <strong id="totalAtividades">0</strong>
+    </div>
+    <div>
+      <span>Próximas atividades</span>
+      <strong id="proximasAtividades">0</strong>
+    </div>
+  </section>
+
+  <section class="formulario-calendario">
+    <h2>Nova atividade</h2>
+
+    <form id="formCalendario">
+
+      <label for="titulo">Nome da atividade</label>
+      <input type="text" id="titulo"
+        placeholder="Ex.: Inspeção das colmeias" required>
+
+      <label for="tipo">Tipo de atividade</label>
+      <select id="tipo" required>
+        <option value="">Selecione</option>
+        <option value="Inspeção">Inspeção</option>
+        <option value="Manutenção">Manutenção</option>
+        <option value="Colheita">Colheita</option>
+        <option value="Alimentação">Alimentação</option>
+        <option value="Outro">Outro</option>
+      </select>
+
+      <label for="apiario">Apiário</label>
+      <select id="apiario">
+        <option value="">Nenhum específico</option>
+      </select>
+
+      <label for="data">Data</label>
+      <input type="date" id="data" required>
+
+      <label for="descricao">Descrição</label>
+      <textarea id="descricao"
+        placeholder="Detalhes da atividade..."></textarea>
+
+      <button type="submit">Salvar atividade</button>
+    </form>
+  </section>
+
+  <section class="lista-calendario">
+    <h2>Minhas atividades</h2>
+    <div id="atividades"></div>
+  </section>
+
+</main>
+
+<script src="js/calendario.js"></script>
+<footer class="rodape-app">
+  <p>ApiControl | Gestão da Apicultura</p>
+  <span>Desenvolvido por Josimária Reis Coêlho</span>
+  <small>© 2026 - Todos os direitos reservados.</small>
+</footer>
+
+</body>
+</html>
+

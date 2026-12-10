@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apiários | ApiControl</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/apiarios.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a class="brand" href="index.html">
+        <span class="brand-mark">⬡</span>
+        <span>
+            <strong>ApiControl</strong>
+            <small>GESTÃO DA APICULTURA</small>
+        </span>
+    </a>
+</header>
+
+<main class="apiarios-container">
+
+    <a href="index.html" class="voltar">← Voltar ao início</a>
+
+    <div class="titulo-pagina">
+        <span class="eyebrow">ORGANIZAÇÃO</span>
+        <h1>Meus Apiários</h1>
+        <p>Cadastre e organize seus locais de produção.</p>
+    </div>
+
+    <section class="formulario-apiario">
+        <h2>Novo apiário</h2>
+
+        <form id="formApiario">
+
+            <label for="codigo">Código de identificação</label>
+            <input type="text" id="codigo"
+                placeholder="Ex: API-001" required>
+
+            <label for="nome">Nome do apiário</label>
+            <input type="text" id="nome"
+                placeholder="Ex: Apiário São José" required>
+
+            <label for="localizacao">Localização</label>
+            <input type="text" id="localizacao"
+                placeholder="Local ou comunidade" required>
+
+            <label for="responsavel">Responsável</label>
+            <input type="text" id="responsavel"
+                placeholder="Nome do responsável">
+
+            <label for="colmeias">Quantidade de colmeias</label>
+            <input type="number" id="colmeias"
+                min="0" value="0" required>
+
+            <label for="observacoes">Observações</label>
+            <textarea id="observacoes"
+                placeholder="Informações sobre o apiário"></textarea>
+
+            <button type="submit">Salvar apiário</button>
+
+        </form>
+    </section>
+
+    <section class="lista-apiarios">
+        <h2>Apiários cadastrados</h2>
+        <div id="listaApiarios">
+            <p class="mensagem-vazia">
+                Nenhum apiário cadastrado.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<script src="js/apiarios.js"></script>
+<footer class="rodape-app">
+  <p>ApiControl | Gestão da Apicultura</p>
+  <span>Desenvolvido por Josimária Reis Coêlho</span>
+  <small>© 2026 - Todos os direitos reservados.</small>
+</footer>
+
+</body>
+</html>
+

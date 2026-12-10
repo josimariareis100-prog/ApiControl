@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ApiControl - Financeiro</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/financeiro.css">
+</head>
+
+<body>
+
+<header class="topo-financeiro">
+  <a href="index.html" class="voltar">← Voltar</a>
+  <h1>Financeiro 💰</h1>
+  <p>Controle as entradas e despesas do seu negócio.</p>
+</header>
+
+<main class="conteudo-financeiro">
+
+  <section class="resumo-financeiro">
+    <div class="saldo">
+      <span>Saldo atual</span>
+      <strong id="saldoAtual">R$ 0,00</strong>
+    </div>
+
+    <div class="resumo-card">
+      <span>Entradas</span>
+      <strong id="totalEntradas">R$ 0,00</strong>
+    </div>
+
+    <div class="resumo-card">
+      <span>Despesas</span>
+      <strong id="totalDespesas">R$ 0,00</strong>
+    </div>
+  </section>
+
+  <section class="formulario-financeiro">
+    <h2>Novo lançamento</h2>
+
+    <form id="formFinanceiro">
+
+      <label for="tipo">Tipo de lançamento</label>
+      <select id="tipo" required>
+        <option value="">Selecione</option>
+        <option value="entrada">Entrada</option>
+        <option value="despesa">Despesa</option>
+      </select>
+
+      <label for="descricao">Descrição</label>
+      <input
+        type="text"
+        id="descricao"
+        placeholder="Ex.: Venda de mel"
+        required
+      >
+
+      <label for="valor">Valor (R$)</label>
+      <input
+        type="number"
+        id="valor"
+        min="0.01"
+        step="0.01"
+        placeholder="Ex.: 150,00"
+        required
+      >
+
+      <label for="data">Data</label>
+      <input type="date" id="data" required>
+
+      <button type="submit">Salvar lançamento</button>
+
+    </form>
+  </section>
+
+  <section class="historico-financeiro">
+    <h2>Histórico financeiro</h2>
+    <div id="listaFinanceiro"></div>
+  </section>
+
+</main>
+
+<script src="js/financeiro.js"></script>
+<footer class="rodape-app">
+  <p>ApiControl | Gestão da Apicultura</p>
+  <span>Desenvolvido por Josimária Reis Coêlho</span>
+  <small>© 2026 - Todos os direitos reservados.</small>
+</footer>
+
+</body>
+</html>
+

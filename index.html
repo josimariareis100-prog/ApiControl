@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#243d2d">
+  <title>ApiControl | Gestão da Apicultura</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ApiControl início">
+      <span class="brand-mark">⬡</span>
+      <span><strong>ApiControl</strong><small>GESTÃO DA APICULTURA</small></span>
+    </a>
+<button
+  class="icon-button"
+  id="todayButton"
+  title="Data de hoje"
+  aria-label="Data de hoje">
+  ☼
+</button>
+  </header>
+
+  <main id="app" class="app-shell">
+    <section class="page active" id="page-inicio">
+      <div class="welcome">
+        <span class="eyebrow">PAINEL GERAL</span>
+        <h1>Olá, apicultor! 🐝</h1>
+        <p>Acompanhe sua atividade em um só lugar.</p>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card"><span class="stat-icon">⌂</span><span class="stat-label">Apiários</span><strong id="statApiaries">0</strong></article>
+        <article class="stat-card honey"><span class="stat-icon">⬡</span><span class="stat-label">Colmeias</span><strong id="statHives">0</strong></article>
+        <article class="stat-card"><span class="stat-icon">♧</span><span class="stat-label">Mel produzido</span><strong id="statHoney">0 kg</strong></article>
+        <article class="stat-card honey"><span class="stat-icon">R$</span><span class="stat-label">Saldo registrado</span><strong id="statBalance">R$ 0,00</strong></article>
+      </div>
+      <div class="section-heading"><div><span class="eyebrow">ORGANIZAÇÃO</span><h2>Acesso rápido</h2></div></div>
+      <div class="quick-grid">
+<a class="quick-card" href="apiarios.html">
+    <span>⌂</span>
+    <b>Apiários</b>
+    <small>Cadastrar locais</small>
+</a>
+        <a class="quick-card" href="colmeias.html">
+    <span>⬡</span>
+    <b>Colmeias</b>
+    <small>Gerenciar colônias</small>
+</a>
+
+        <a href="producao.html" class="quick-card">
+  <span>🍯</span>
+  <h3>Produção de Mel</h3>
+  <p>Registre suas colheitas</p>
+  </a>
+
+        <a class="quick-card" href="financeiro.html">
+            <span>R$</span>
+            <b>Financeiro</b>
+            <small>Entradas e despesas</small>
+        </a>
+        <a href="calendario.html" class="quick-card">
+  <span>📅</span>
+  <h3>Calendário</h3>
+  <p>Organize suas atividades</p>
+</a>
+
+        <a href="relatorios.html" class="quick-card">
+  <span>📊</span>
+  <h3>Relatórios</h3>
+  <p>Acompanhe os resultados</p>
+</a>
+
+      </div>
+      <div class="panel">
+        <div class="section-heading"><div><span class="eyebrow">PRÓXIMOS COMPROMISSOS</span><h2>Atividades</h2></div><button class="text-button" data-go="calendario">Ver todas</button></div>
+        <div id="homeEvents" class="empty-state">Nenhuma atividade cadastrada. Adicione tarefas no calendário.</div>
+      </div>
+    </section>
+
+    <section class="page" id="page-apiarios">
+      <div class="page-heading"><span class="eyebrow">SEUS LOCAIS DE PRODUÇÃO</span><h1>Apiários</h1><p>Cadastre e organize os locais onde estão suas colmeias.</p></div>
+      <button class="primary-button" data-open="apiary">＋ Cadastrar apiário</button>
+      <div id="apiaryList" class="record-list"></div>
+    </section>
+
+    <section class="page" id="page-colmeias">
+      <div class="page-heading"><span class="eyebrow">MANEJO E ACOMPANHAMENTO</span><h1>Colmeias</h1><p>Identifique cada colmeia e acompanhe suas condições.</p></div>
+      <button class="primary-button" data-open="hive">＋ Cadastrar colmeia</button>
+      <div id="hiveList" class="record-list"></div>
+    </section>
+
+    <section class="page" id="page-producao">
+      <div class="page-heading"><span class="eyebrow">COLHEITAS</span><h1>Produção de mel</h1><p>Registre cada colheita e acompanhe o volume produzido.</p></div>
+      <button class="primary-button" data-open="harvest">＋ Registrar colheita</button>
+      <div class="summary-panel"><span>Total registrado</span><strong id="productionTotal">0 kg</strong></div>
+      <div id="harvestList" class="record-list"></div>
+    </section>
+
+    <section class="page" id="page-financeiro">
+      <div class="page-heading"><span class="eyebrow">CONTROLE DE VALORES</span><h1>Financeiro</h1><p>Registre vendas, compras e outras movimentações.</p></div>
+      <div class="finance-summary">
+        <article><span>Entradas</span><strong id="incomeTotal">R$ 0,00</strong></article>
+        <article><span>Despesas</span><strong id="expenseTotal">R$ 0,00</strong></article>
+        <article class="balance"><span>Saldo</span><strong id="financeBalance">R$ 0,00</strong></article>
+      </div>
+      <button class="primary-button" data-open="finance">＋ Nova movimentação</button>
+      <div id="financeList" class="record-list"></div>
+    </section>
+
+    <section class="page" id="page-calendario">
+      <div class="page-heading"><span class="eyebrow">PLANEJAMENTO</span><h1>Calendário</h1><p>Organize inspeções, manejos e outras atividades.</p></div>
+      <button class="primary-button" data-open="event">＋ Agendar atividade</button>
+      <div id="eventList" class="record-list"></div>
+    </section>
+
+    <section class="page" id="page-relatorios">
+      <div class="page-heading"><span class="eyebrow">ACOMPANHAMENTO</span><h1>Relatórios</h1><p>Consulte um resumo dos registros feitos no aplicativo.</p></div>
+      <div class="report-grid">
+        <article class="report-card"><span>Apiários cadastrados</span><strong id="reportApiaries">0</strong></article>
+        <article class="report-card"><span>Colmeias cadastradas</span><strong id="reportHives">0</strong></article>
+        <article class="report-card"><span>Colheitas registradas</span><strong id="reportHarvests">0</strong></article>
+        <article class="report-card"><span>Atividades agendadas</span><strong id="reportEvents">0</strong></article>
+      </div>
+      <div class="panel"><h2>Produção por registro</h2><div id="reportProduction" class="empty-state">Ainda não há colheitas registradas.</div></div>
+      <p class="disclaimer">Os relatórios refletem somente os dados cadastrados neste aparelho.</p>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Navegação principal">
+    <button class="nav-item selected" data-page="inicio"><span>⌂</span><small>Início</small></button>
+    <button class="nav-item" data-page="apiarios"><span>⌖</span><small>Apiários</small></button>
+    <button class="nav-item" data-page="colmeias"><span>⬡</span><small>Colmeias</small></button>
+    <button class="nav-item" data-page="producao"><span>♧</span><small>Produção</small></button>
+    <button class="nav-item" data-page="mais"><span>•••</span><small>Mais</small></button>
+  </nav>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header"><h2 id="modalTitle">Novo registro</h2><button class="close-button" id="closeModal" aria-label="Fechar">×</button></div>
+      <form id="recordForm">
+
+        

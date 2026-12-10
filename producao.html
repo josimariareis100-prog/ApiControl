@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ApiControl - Produção</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/producao.css">
+</head>
+<body>
+
+<header class="topo-producao">
+  <a href="index.html" class="voltar">← Voltar</a>
+  <h1>Produção de Mel 🍯</h1>
+  <p>Registre e acompanhe suas colheitas.</p>
+</header>
+
+<main class="conteudo-producao">
+
+  <section class="resumo-producao">
+    <div>
+      <span>Total produzido</span>
+      <strong id="totalKg">0 kg</strong>
+    </div>
+    <div>
+      <span>Colheitas registradas</span>
+      <strong id="totalColheitas">0</strong>
+    </div>
+  </section>
+
+  <section class="formulario-producao">
+    <h2>Registrar colheita</h2>
+
+    <form id="formProducao">
+
+      <label for="apiario">Apiário</label>
+      <select id="apiario" required>
+        <option value="">Selecione o apiário</option>
+      </select>
+
+      <label for="colmeia">Colmeia</label>
+      <select id="colmeia" required>
+        <option value="">Selecione a colmeia</option>
+      </select>
+
+      <label for="data">Data da colheita</label>
+      <input type="date" id="data" required>
+
+      <label for="quantidade">Quantidade produzida (kg)</label>
+      <input type="number" id="quantidade" min="0.01" step="0.01" placeholder="Ex.: 15.5" required>
+
+      <label for="tipo">Tipo de mel</label>
+      <input type="text" id="tipo" placeholder="Ex.: Mel silvestre">
+
+      <label for="valor">Valor obtido (R$)</label>
+      <input type="number" id="valor" min="0" step="0.01" placeholder="Ex.: 250.00">
+
+      <label for="observacoes">Observações</label>
+      <textarea id="observacoes" placeholder="Informações sobre a colheita..."></textarea>
+
+      <button type="submit">Salvar colheita</button>
+    </form>
+  </section>
+
+  <section class="historico-producao">
+    <h2>Histórico de colheitas</h2>
+    <div id="listaProducao"></div>
+  </section>
+
+</main>
+
+<script src="js/producao.js"></script>
+<footer class="rodape-app">
+  <p>ApiControl | Gestão da Apicultura</p>
+  <span>Desenvolvido por Josimária Reis Coêlho</span>
+  <small>© 2026 - Todos os direitos reservados.</small>
+</footer>
+
+</body>
+</html>
+

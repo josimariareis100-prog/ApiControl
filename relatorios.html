@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ApiControl - Relatórios</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/relatorios.css">
+</head>
+
+<body>
+
+<header class="topo-relatorios">
+  <a href="index.html" class="voltar">← Voltar</a>
+  <h1>Relatórios 📊</h1>
+  <p>Acompanhe os resultados do seu apiário.</p>
+</header>
+
+<main class="conteudo-relatorios">
+
+  <section class="indicadores">
+    <div class="indicador">
+      <span>Apiários</span>
+      <strong id="totalApiarios">0</strong>
+    </div>
+
+    <div class="indicador">
+      <span>Colmeias</span>
+      <strong id="totalColmeias">0</strong>
+    </div>
+
+    <div class="indicador">
+      <span>Produção de mel</span>
+      <strong id="totalMel">0 kg</strong>
+    </div>
+
+    <div class="indicador">
+      <span>Atividades</span>
+      <strong id="totalAtividades">0</strong>
+    </div>
+  </section>
+
+  <section class="relatorio-card">
+    <h2>Resumo da produção</h2>
+
+    <div class="barra-info">
+      <span>Quantidade produzida</span>
+      <strong id="quantidadeMel">0 kg</strong>
+    </div>
+
+    <div class="barra-fundo">
+      <div id="barraProducao" class="barra-producao"></div>
+    </div>
+
+    <p id="mediaProducao">Nenhuma colheita registrada.</p>
+  </section>
+
+  <section class="relatorio-card">
+    <h2>Resumo financeiro</h2>
+
+    <div class="linha-relatorio">
+      <span>Entradas</span>
+      <strong id="entradas">R$ 0,00</strong>
+    </div>
+
+    <div class="linha-relatorio">
+      <span>Despesas</span>
+      <strong id="despesas">R$ 0,00</strong>
+    </div>
+
+    <div class="linha-relatorio saldo-relatorio">
+      <span>Saldo</span>
+      <strong id="saldo">R$ 0,00</strong>
+    </div>
+  </section>
+
+  <section class="relatorio-card">
+    <h2>Situação das colmeias</h2>
+
+    <div class="linha-relatorio">
+      <span>Ativas</span>
+      <strong id="colmeiasAtivas">0</strong>
+    </div>
+
+    <div class="linha-relatorio">
+      <span>Em observação</span>
+      <strong id="colmeiasObservacao">0</strong>
+    </div>
+
+    <div class="linha-relatorio">
+      <span>Inativas</span>
+      <strong id="colmeiasInativas">0</strong>
+    </div>
+  </section>
+
+  <section class="relatorio-card">
+    <h2>Atividades</h2>
+
+    <div class="linha-relatorio">
+      <span>Concluídas</span>
+      <strong id="atividadesConcluidas">0</strong>
+    </div>
+
+    <div class="linha-relatorio">
+      <span>Pendentes</span>
+      <strong id="atividadesPendentes">0</strong>
+    </div>
+  </section>
+
+  <button class="botao-atualizar" onclick="atualizarRelatorios()">
+    Atualizar relatórios
+  </button>
+
+</main>
+
+<script src="js/relatorios.js"></script>
+
+<div class="botoes-relatorios">
+    <button onclick="imprimirRelatorio()">
+        Imprimir relatório
+    </button>
+</div>
+
+<footer class="rodape-app">
+  <p>ApiControl | Gestão da Apicultura</p>
+  <span>Desenvolvido por Josimária Reis Coêlho</span>
+  <small>© 2026 - Todos os direitos reservados.</small>
+</footer>
+
+</body>
+</html>
+

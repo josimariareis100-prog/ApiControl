@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colmeias | ApiControl</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/colmeias.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a class="brand" href="index.html">
+        <span class="brand-mark">⬡</span>
+        <span>
+            <strong>ApiControl</strong>
+            <small>GESTÃO DA APICULTURA</small>
+        </span>
+    </a>
+</header>
+
+<main class="colmeias-container">
+
+    <a href="index.html" class="voltar">← Voltar ao início</a>
+
+    <div class="titulo-pagina">
+        <span class="eyebrow">MANEJO E ACOMPANHAMENTO</span>
+        <h1>Minhas Colmeias</h1>
+        <p>Gerencie e acompanhe suas colônias.</p>
+    </div>
+
+    <section class="resumo-colmeias">
+        <div>
+            <span>Total de colmeias</span>
+            <strong id="totalColmeias">0</strong>
+        </div>
+
+        <div>
+            <span>Em observação</span>
+            <strong id="colmeiasObservacao">0</strong>
+        </div>
+    </section>
+
+    <section class="cadastro-colmeia">
+        <h2>Nova colmeia</h2>
+
+        <form id="formColmeia">
+
+            <label for="codigo">Código da colmeia</label>
+            <input type="text" id="codigo"
+                placeholder="Ex: COL-001" required>
+
+            <label for="apiario">Apiário</label>
+            <select id="apiario" required>
+                <option value="">Selecione um apiário</option>
+            </select>
+
+            <label for="dataCadastro">Data do cadastro</label>
+            <input type="date" id="dataCadastro" required>
+
+            <label for="situacao">Situação</label>
+            <select id="situacao">
+                <option value="Ativa">Ativa</option>
+                <option value="Em observação">Em observação</option>
+                <option value="Inativa">Inativa</option>
+            </select>
+
+            <label for="rainha">Presença da rainha</label>
+            <select id="rainha">
+                <option value="Presente">Presente</option>
+                <option value="Não confirmada">Não confirmada</option>
+                <option value="Ausente">Ausente</option>
+            </select>
+
+            <label for="condicao">Condição da colônia</label>
+            <select id="condicao">
+                <option value="Boa">Boa</option>
+                <option value="Regular">Regular</option>
+                <option value="Necessita acompanhamento">
+                    Necessita acompanhamento
+                </option>
+            </select>
+
+            <label for="observacoes">Observações</label>
+            <textarea id="observacoes"
+                placeholder="Informações sobre a colmeia"></textarea>
+
+            <button type="submit">Salvar colmeia</button>
+
+        </form>
+    </section>
+
+    <section class="lista-colmeias">
+        <h2>Colmeias cadastradas</h2>
+
+        <div id="listaColmeias">
+            <p class="mensagem-vazia">
+                Nenhuma colmeia cadastrada.
+            </p>
+        </div>
+    </section>
+
+    <section class="historico-inspecoes">
+        <h2>Histórico de inspeções</h2>
+
+        <div id="listaInspecoes">
+            <p class="mensagem-vazia">
+                Nenhuma inspeção registrada.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<script src="js/colmeias.js"></script>
+<footer class="rodape-app">
+  <p>ApiControl | Gestão da Apicultura</p>
+  <span>Desenvolvido por Josimária Reis Coêlho</span>
+  <small>© 2026 - Todos os direitos reservados.</small>
+</footer>
+
+</body>
+</html>
+
